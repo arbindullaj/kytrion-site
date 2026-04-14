@@ -1,0 +1,13 @@
+{
+  "name": "kytrion-site",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.3",
+    "express": "^4.21.2",
+    "stripe": "^18.0.0"
+  }
+}
